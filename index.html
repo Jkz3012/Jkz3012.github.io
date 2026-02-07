@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi San Valentín 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- PANTALLA INICIAL -->
+<div class="inicio" id="inicio">
+    <h1>¿Quieres ser mi San Valentín? ❤️</h1>
+    <div class="botones">
+        <button onclick="aceptar()">Sí 💖</button>
+        <button id="no">No 🙈</button>
+    </div>
+</div>
+
+<!-- Corazones -->
+<div class="hearts"></div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Feliz San Valentín amor mío ❤️</h1>
+    <p>Gracias por ser mi lugar seguro, darme esa confianza y todo el amor que nos damos 💕</p>
+    <p id="fraseRandom"></p>
+</section>
+
+<!-- MUSICA -->
+<section class="musica">
+    <h2>Primero… escoge la canción 🎶</h2>
+    <button onclick="cambiarCancion('Hechaparami.mp3')">❤️ Hecha pa' mi</button>
+    <button onclick="cambiarCancion('otra.mp3')">💕 Nuestra canción</button>
+
+    <audio id="audio" autoplay loop>
+        <source src="Hechaparami.mp3" type="audio/mp3">
+    </audio>
+</section>
+
+<!-- HISTORIA -->
+<section class="historia">
+    <h2>Nuestra Historia en resumen 💞</h2>
+    <div class="timeline">
+        <div class="event"><span>🌸</span><p>El día que empezamos a hablar.</p></div>
+        <div class="event"><span>💬</span><p>Las conversaciones que nunca terminaban.</p></div>
+        <div class="event"><span>😊</span><p>Las risas que se volvieron costumbre.</p></div>
+        <div class="event"><span>❤️</span><p>Cuando entendí que eras tú.</p></div>
+        <div class="event"><span>💍</span><p>Todo lo que aún nos espera.</p></div>
+    </div>
+</section>
+
+<!-- MENSAJE -->
+<section class="mensaje">
+    <h2>Tú te mereces bonitas cosas mi amorcito hermosa ❤️</h2>
+    <p>
+        Primero pensé: “¿Qué puedo hacer para sorprenderla en este día tan especial?”
+        y luego recordé todas las cosas lindas que hemos vivido juntos.
+        Las risas, los abrazos y cada momento que me hizo amarte más.
+        Así que decidí crear esto para ti. Espero te guste y te haga sonreír❤️
+        psdt: No sabia mucho que música ponerle así que puse una que me gusta jeje ❤️
+    </p>
+</section>
+
+<!-- CONTADOR -->
+<section class="contador">
+    <h2>Nuestro tiempo juntos ⏳</h2>
+    <p id="tiempo"></p>
+</section>
+
+<!-- MENSAJE SECRETO -->
+<section class="secreto">
+    <h2>Un mensajito solo para ti 💌</h2>
+    <button onclick="mostrarSecreto()">Toca aquí amor ❤️</button>
+    <p id="mensajeSecreto" class="oculto">
+        Gracias por existir, por quedarte y por elegirme siempre ❤️
+    </p>
+</section>
+
+<!-- BOTON GALERIA -->
+<section class="hero">
+    <button onclick="scrollGaleria()">Ver nuestros momentos ❤️</button>
+</section>
+
+<!-- INTRO GALERIA -->
+<section class="intro-galeria">
+    <h2>Un pedacito de nosotros 📸</h2>
+    <p>
+        Cada foto guarda un recuerdo, una sonrisa y un momento
+        que siempre voy a atesorar contigo ❤️
+    </p>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+    <h2>Nuestros Recuerdos 📸</h2>
+    <div class="grid">
+        <img src="foto1.png" onclick="verImagen(this)">
+        <img src="foto2.png" onclick="verImagen(this)">
+        <img src="foto3.png" onclick="verImagen(this)">
+        <img src="foto4.png" onclick="verImagen(this)">
+        <img src="foto5.png" onclick="verImagen(this)">
+        <img src="foto6.png" onclick="verImagen(this)">
+        <img src="foto7.png" onclick="verImagen(this)">
+        <img src="foto8.png" onclick="verImagen(this)">
+        <img src="foto9.png" onclick="verImagen(this)">
+        <img src="foto10.png" onclick="verImagen(this)">
+        <img src="foto11.png" onclick="verImagen(this)">
+        <img src="foto12.png" onclick="verImagen(this)">
+        <img src="foto13.png" onclick="verImagen(this)">
+        <img src="foto14.png" onclick="verImagen(this)">
+        <img src="foto15.png" onclick="verImagen(this)">
+        <img src="foto16.png" onclick="verImagen(this)">
+        <img src="foto17.png" onclick="verImagen(this)">
+        <img src="foto18.png" onclick="verImagen(this)">
+        <img src="foto19.png" onclick="verImagen(this)">
+    </div>
+</section>
+
+<!-- LO QUE AMO -->
+<section class="amo">
+    <h2>Lo que amo de ti 💘</h2>
+    <ul>
+        <li>Tu sonrisa</li>
+        <li>Tu forma de ser</li>
+        <li>Cómo me apoyas</li>
+        <li>Cómo me miras</li>
+        <li>Cómo me haces sentir</li>
+    </ul>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+    <h2>Siempre tú 💘</h2>
+    <p>Espero te haya gustado esta sorpresita ❤️</p>
+    <button onclick="finalSorpresa()">Un último mensaje 💖</button>
+    <p id="finalMsg"></p>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <span onclick="cerrarModal()">✖</span>
+    <img id="modalImg">
+    <p id="textoFoto"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
